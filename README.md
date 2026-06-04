@@ -10,32 +10,33 @@ Funded hesaptan spot hesaba geçiş için Monte Carlo simülasyon modeli. Mevcut
 - Recharts ile servet projeksiyonu ve olasılık grafikleri
 - Türkçe arayüz, USD/TRY dönüşümü
 
-## Kullanım
-
-React projesine `MilyonModelV3.jsx` bileşenini import edin:
-
-```jsx
-import MilyonModelV3 from "./MilyonModelV3";
-
-export default function App() {
-  return <MilyonModelV3 />;
-}
-```
-
-### Bağımlılıklar
-
-- React
-- recharts
+## Geliştirme
 
 ```bash
-npm install react recharts
+npm install
+npm run dev
 ```
+
+Tarayıcıda `http://localhost:5173` adresini aç.
+
+## Production build
+
+```bash
+npm run build
+npm start
+```
+
+Railway / Railpack otomatik olarak `npm run build` ve `npm start` komutlarını çalıştırır.
 
 ## Dosyalar
 
 | Dosya | Açıklama |
 |-------|----------|
-| `MilyonModelV3.jsx` | Ana simülasyon bileşeni |
+| `src/MilyonModelV3.jsx` | Ana simülasyon bileşeni |
+| `src/App.jsx` | Uygulama kabuğu |
+| `src/main.jsx` | React giriş noktası |
+| `index.html` | Vite HTML şablonu |
+| `vite.config.js` | Vite yapılandırması |
 
 ## Lisans
 
